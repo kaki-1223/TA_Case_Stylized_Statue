@@ -4,9 +4,11 @@
 
 A real-time Unity technical art study focused on procedural moss materials, shell-based short fur, subtle VFX, and atmospheric look development in URP.
 
-<p align="center">
-  <img src="Docs/Preview.mp4" alt="Stylized Moss Statue preview" width="100%">
-</p>
+## Project Preview
+
+https://github.com/user-attachments/assets/c2c79454-d7dc-4944-a518-0ae4bcde1ddf
+
+
 
 ## Overview
 
@@ -82,7 +84,7 @@ Supporting plants use height-masked vertex displacement. The lower part of each 
 
 ## Project Information
 
-- Engine: Unity 2022.3 LTS
+- Engine: Unity 2022.3.62f1c1
 - Render Pipeline: Universal Render Pipeline
 - Shader Development: Shader Graph
 - Visual Effects: VFX Graph
@@ -91,7 +93,7 @@ Supporting plants use height-masked vertex displacement. The lower part of each 
 ## How to Run
 
 1. Clone or download this repository.
-2. Open the project with Unity 2022.3 LTS.
+2. Open the project with Unity 2022.3.62f1c1
 3. Open `Assets/Scenes/statue2.unity`.
 4. Enter Play Mode.
 

@@ -4,9 +4,8 @@
 
 这是一个使用 Unity URP 制作的实时技术美术案例，主要研究程序化苔藓材质、Shell 短绒、辅助 VFX 与整体氛围塑造。
 
-<p align="center">
-  <img src="Docs/Preview.mp4" alt="风格化苔藓雕塑预览" width="100%">
-</p>
+## 项目预览
+https://github.com/user-attachments/assets/c2c79454-d7dc-4944-a518-0ae4bcde1ddf
 
 ## 项目简介
 
@@ -82,7 +81,7 @@ Shader 还提供了多个 Debug Mode，用于单独检查主要中间结果，�
 
 ## 项目信息
 
-- 引擎：Unity 2022.3 LTS
+- 引擎：Unity 2022.3.62f1c1
 - 渲染管线：Universal Render Pipeline
 - Shader：Shader Graph
 - 特效：VFX Graph
@@ -91,7 +90,7 @@ Shader 还提供了多个 Debug Mode，用于单独检查主要中间结果，�
 ## 打开方式
 
 1. Clone 或下载本仓库。
-2. 使用 Unity 2022.3 LTS 打开项目。
+2. 使用 Unity 2022.3.62f1c1 打开项目。
 3. 打开 `Assets/Scenes/statue2.unity`。
 4. 进入 Play Mode。
 
